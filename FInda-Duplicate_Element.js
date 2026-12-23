@@ -1,3 +1,18 @@
+//Brute Force
+const Brute_Force = (arr) => {
+  let res=[]
+  for(let i=0;i<arr.length;i++){
+    for(let j=i+1;j<arr.length;j++){
+      if(arr[i]===arr[j]){
+        res.push(arr[i])
+        break
+      }
+    }
+  }
+  return res
+};
+const arr1 = [1, 2, 3, 2, 4, 5, 3, 3, 6];
+console.log(praBrute_ForcetiBrute_Forcee(arr1));
 // #using set 
 const practice = (arr) => {
   let set = new Set();
@@ -11,5 +26,5 @@ const practice = (arr) => {
   }
   return [...dup]
 };
-const arr = [1, 2, 3, 2, 4, 5, 3, 3, 6];
-console.log(practice(arr));
+const arr2 = [1, 2, 3, 2, 4, 5, 3, 3, 6];
+console.log(practice(arr2));
