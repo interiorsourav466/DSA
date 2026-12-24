@@ -28,3 +28,22 @@ const practice = (arr) => {
 };
 const arr2 = [1, 2, 3, 2, 4, 5, 3, 3, 6];
 console.log(practice(arr2));
+
+ const  findDuplicates=(arr) =>{
+        let res = [];
+
+        for (let i = 0; i < arr.length; i++) {
+
+            let idx = Math.abs(arr[i]) - 1;
+
+            if (arr[idx] < 0) {
+                res.push(Math.abs(arr[i]));
+            } else {
+                arr[idx] = -arr[idx];
+            }
+        }
+
+        return res;
+    }
+    const arr3 = [1, 2, 3, 2, 4, 5, 3, 3, 6];
+console.log(practice(arr3));
